@@ -26,7 +26,7 @@ building toward a bare metal drone flight controller prototype.
 | Phase | Status |
 |-------|--------|
 | Phase 0 | 🔄 In Progress |
-| Phase 1 | ⏳ Pending |
+| Phase 1 | 🔄 In Progress |
 | Phase 2 | ⏳ Pending |
 | Phase 3 | ⏳ Pending |
 | Phase 4 | ⏳ Pending |
